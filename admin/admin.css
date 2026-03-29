@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f2f7f3;
+  color: #173026;
+}
+
+.admin-wrap {
+  width: min(1100px, 94%);
+  margin: 24px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.admin-card {
+  background: #fff;
+  border: 1px solid #d7e6dc;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 24px rgba(19, 43, 30, 0.08);
+}
+
+h1,
+h2 {
+  margin: 0 0 10px;
+}
+
+.sub {
+  color: #4f675b;
+  margin: 0 0 14px;
+}
+
+.row {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.two-col {
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+input,
+textarea {
+  border: 1px solid #cde1d4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2a8f4b;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #2a8f4b;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #edf5ef;
+  color: #1d6a36;
+  border: 1px solid #cfe3d5;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.events-list {
+  display: grid;
+  gap: 10px;
+  max-height: 420px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.event-row {
+  border: 1px solid #d7e4da;
+  border-radius: 10px;
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+  background: #fbfdfb;
+}
+
+.event-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.event-title {
+  font-weight: 700;
+}
+
+.event-meta {
+  color: #547164;
+  font-size: 0.9rem;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.row-actions button {
+  padding: 7px 10px;
+  font-size: 0.86rem;
+}
+
+.top-gap {
+  margin-top: 12px;
+}
+
+.hint {
+  margin-top: 12px;
+  color: #4b6559;
+}
+
+.status {
+  min-height: 20px;
+  margin: 8px 0 0;
+  font-weight: 600;
+  color: #1d6a36;
+}
+
+@media (max-width: 920px) {
+  .admin-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IAAS Admin | Geçmiş Etkinlik Yönetimi</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-wrap">
+    <section class="admin-card">
+      <h1>Geçmiş Etkinlik Yönetimi</h1>
+      <p class="sub">Bu panel ana siteden bağımsız çalışır. Verileri JSON olarak yönetir.</p>
+
+      <div class="row">
+        <label for="event-title">Etkinlik Başlığı</label>
+        <input id="event-title" type="text" placeholder="Örn: Sürdürülebilir Tarım Atölyesi">
+      </div>
+      <div class="row two-col">
+        <div>
+          <label for="event-date">Tarih</label>
+          <input id="event-date" type="text" placeholder="Örn: 10 Mart 2026">
+        </div>
+        <div>
+          <label for="event-location">Konum</label>
+          <input id="event-location" type="text" placeholder="Örn: NOHÜ Kampüs">
+        </div>
+      </div>
+      <div class="row">
+        <label for="event-image">Görsel Yolu</label>
+        <input id="event-image" type="text" placeholder="Örn: images/etkinlik-1.jpg">
+      </div>
+      <div class="row">
+        <label for="event-description">Açıklama</label>
+        <textarea id="event-description" rows="4" placeholder="Etkinlik özeti"></textarea>
+      </div>
+
+      <div class="actions">
+        <button id="add-btn" type="button">Etkinlik Ekle</button>
+        <button id="update-btn" type="button" class="secondary" disabled>Seçileni Güncelle</button>
+        <button id="clear-btn" type="button" class="secondary">Formu Temizle</button>
+      </div>
+    </section>
+
+    <section class="admin-card">
+      <h2>Etkinlik Listesi</h2>
+      <div id="events-list" class="events-list"></div>
+
+      <div class="actions top-gap">
+        <button id="download-btn" type="button">JSON İndir</button>
+        <button id="copy-btn" type="button" class="secondary">JSON Kopyala</button>
+      </div>
+
+      <div class="row top-gap">
+        <label for="import-file">JSON Yükle</label>
+        <input id="import-file" type="file" accept=".json,application/json">
+      </div>
+
+      <p class="hint">Ana sitenin kullandığı dosya yolu: <strong>data/past-events/events.json</strong></p>
+      <p id="status" class="status"></p>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

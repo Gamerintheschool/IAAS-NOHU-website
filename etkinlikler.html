@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title-tag" data-i18n="meta.eventsTitle">IAAS | Etkinlikler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="header-left">
+        <a href="index.html" class="brand" aria-label="Ana sayfaya dön">
+          <img src="IAAS LOGO TRANSPARENT.png" alt="IAAS Logosu">
+        </a>
+        <div class="header-logos">
+          <img src="Logolar/zorunluluk/IAAS NİĞDE LOGO-CLEAN.png" alt="IAAS Niğde resmi logo">
+          <img src="Logolar/zorunluluk/IAAS TÜRKİYE LOGO-CLEAN.png" alt="IAAS Türkiye resmi logo">
+        </div>
+      </div>
+      <div class="header-right">
+        <nav>
+          <a href="index.html" data-i18n="nav.home">Ana Sayfa</a>
+          <a href="hakkimizda.html" data-i18n="nav.about">Hakkımızda</a>
+          <a href="etkinlikler.html" class="active" data-i18n="nav.events">Etkinlikler</a>
+          <a href="iletisim.html" data-i18n="nav.contact">İletişim</a>
+        </nav>
+        <div class="lang-switch">
+          <button type="button" data-lang="tr">TR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <p class="eyebrow" data-i18n="events.eyebrow">IAAS NOHÜ Etkinlik Takvimi</p>
+      <h1 class="page-title" data-i18n="events.title">Yaklaşan etkinlikler</h1>
+      <div class="cards">
+        <article class="event-card">
+          <span class="tag" data-i18n="events.upcoming1Tag">Atölye</span>
+          <h3 data-i18n="events.upcoming1Title">Sürdürülebilir Tarım Buluşması</h3>
+          <p data-i18n="events.upcoming1Desc">Kulüp üyeleri ve davetli konuşmacılarla interaktif tartışma oturumu.</p>
+        </article>
+        <article class="event-card">
+          <span class="tag" data-i18n="events.upcoming2Tag">Saha Günü</span>
+          <h3 data-i18n="events.upcoming2Title">Yerel Üretici Ziyareti</h3>
+          <p data-i18n="events.upcoming2Desc">Tarım uygulamalarını yerinde gözlemleyip sosyal içerik ürettiğimiz saha ziyareti.</p>
+        </article>
+        <article class="event-card">
+          <span class="tag" data-i18n="events.upcoming3Tag">Topluluk</span>
+          <h3 data-i18n="events.upcoming3Title">Yeni Üye Tanışma Günü</h3>
+          <p data-i18n="events.upcoming3Desc">Kulüp ekipleri, çalışma grupları ve dönem hedeflerinin tanıtımı.</p>
+        </article>
+      </div>
+      <div class="page-actions">
+        <a href="iletisim.html" class="btn btn-primary" data-i18n="events.contactBtn">Katılım İçin İletişime Geç</a>
+      </div>
+
+      <section class="past-events-section">
+        <div class="past-events-head">
+          <h2 data-i18n="events.pastTitle">Geçmiş Etkinlikler</h2>
+          <p data-i18n="events.pastDesc">Bu alan verileri özel klasördeki JSON dosyasından otomatik olarak yüklenir.</p>
+        </div>
+        <div id="past-events-grid" class="past-events-grid"></div>
+      </section>
+    </div>
+  </main>
+  <script src="lang.js"></script>
+  <script src="etkinlikler.js"></script>
+</body>
+</html>
